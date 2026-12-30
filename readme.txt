@@ -22,3 +22,5 @@ Software & Accessories:
 3) Raspberry Pi OS (Lite/Full) - Burn onto SD Card
 4) MQTT Libraries (paho-mqtt) - For Python scripts
 5) Multimeter (For testing and debugging)
+
+License: Copyright (c) Swayam Gupta. Source-available and free to use for any purpose. You may change your own copy and send pull requests, but you may not copy the code into another project or use it to build a clone. See the LICENSE file for the full terms.
